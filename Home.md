@@ -15,3 +15,8 @@ https://jocobo.leaflet.pub/3m5scfnuvek23
 
 ## Other LaTeX Editors
 https://tex.stackexchange.com/questions/339/latex-editors-ides
+
+# AI Research Tools
+https://www.researchrabbit.ai/
+https://openknowledgemaps.org/
+https://www.perplexity.ai/
