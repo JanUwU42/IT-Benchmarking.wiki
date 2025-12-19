@@ -15,6 +15,7 @@ https://jocobo.leaflet.pub/3m5scfnuvek23
 
 ## Other LaTeX Editors
 https://tex.stackexchange.com/questions/339/latex-editors-ides
+https://www.scijournal.org/articles/best-latex-editors?utm_source=chatgpt.com
 
 # AI Research Tools
 https://www.researchrabbit.ai/
