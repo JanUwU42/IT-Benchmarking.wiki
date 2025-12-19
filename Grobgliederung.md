@@ -5,14 +5,15 @@
 
 2. Technologische Grundlagen
    * AI-Benchmarking
+   * KI Agenten und LLM
    * n8n
    * OLLAMA
      * Begrenzung eigene Hardware
-   * KI Agenten und LLM
 
 3. Methodisches Vorgehen
    * Kennzahlen auswählen
    * Auswahl von Beispieldatensätzen Kaggle
+      * Was ist Kaggle
       * Datenqualität
       * Relevanz/Aussagekraft der Daten
 
