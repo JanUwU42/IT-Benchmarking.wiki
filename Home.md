@@ -1,1 +1,17 @@
 Welcome to the IT-Benchmarking wiki!
+
+# Ressources
+## Setup VS Code/Codium to work with LaTeX
+https://mathjiajia.github.io/vscode-and-latex/
+https://junruren.com/posts/2025/06/LaTeX-VSCode/
+
+## Setup NeoVim to work with LaTeX
+https://github.com/lervag/vimtex
+https://www.dmsussman.org/resources/vimandlatex/
+https://ejmastnak.com/tutorials/vim-latex/intro/
+
+## Setup Zed to work with LaTeX
+https://jocobo.leaflet.pub/3m5scfnuvek23
+
+## Other LaTeX Editors
+https://tex.stackexchange.com/questions/339/latex-editors-ides
