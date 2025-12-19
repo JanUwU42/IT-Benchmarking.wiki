@@ -18,5 +18,7 @@ https://tex.stackexchange.com/questions/339/latex-editors-ides
 
 # AI Research Tools
 https://www.researchrabbit.ai/
+
 https://openknowledgemaps.org/
+
 https://www.perplexity.ai/
