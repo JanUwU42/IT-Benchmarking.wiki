@@ -24,7 +24,7 @@
 
 4. Prototypische Implementierung 2 Seiten
 5. Auswertung 3 Seiten
-6. Fazit  3 Seiten
+6. Fazit  2 Seiten
    * Usefulness und Angemessenheit
 
    
