@@ -3,23 +3,38 @@ Abgabe: 27.02.
 Zwischenabgabe: 30.01.
 
 # Ressources
-## Setup VS Code/Codium to work with LaTeX
+## Setup N8N & Ollama
+`brew install ollama`
+
+`ollama serve`
+
+`ollama run gemma3:1b`
+
+`docker volume create n8n_data`
+
+`docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n`
+## LaTeX Editor
+### Setup VS Code/Codium to work with LaTeX
 https://mathjiajia.github.io/vscode-and-latex/
+
 https://junruren.com/posts/2025/06/LaTeX-VSCode/
 
-## Setup NeoVim to work with LaTeX
+### Setup NeoVim to work with LaTeX
 https://github.com/lervag/vimtex
+
 https://www.dmsussman.org/resources/vimandlatex/
+
 https://ejmastnak.com/tutorials/vim-latex/intro/
 
-## Setup Zed to work with LaTeX
+### Setup Zed to work with LaTeX
 https://jocobo.leaflet.pub/3m5scfnuvek23
 
-## Other LaTeX Editors
+### Other LaTeX Editors
 https://tex.stackexchange.com/questions/339/latex-editors-ides
+
 https://www.scijournal.org/articles/best-latex-editors?utm_source=chatgpt.com
 
-# AI Research Tools
+## AI Research Tools
 https://www.researchrabbit.ai/
 
 https://openknowledgemaps.org/
