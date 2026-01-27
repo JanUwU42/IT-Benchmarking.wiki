@@ -36,9 +36,16 @@ https://tex.stackexchange.com/questions/339/latex-editors-ides
 
 https://www.scijournal.org/articles/best-latex-editors?utm_source=chatgpt.com
 
+### Setup Tools to work with BibTex/BibLatex
+https://www.overleaf.com/learn/latex/Bibliography_management_in_LaTeX
+
+https://www.youtube.com/watch?v=bxXMZV9f9P8
+
 ## AI Research Tools
 https://www.researchrabbit.ai/
 
 https://openknowledgemaps.org/
 
 https://www.perplexity.ai/
+
+
