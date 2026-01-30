@@ -31,6 +31,36 @@ https://ejmastnak.com/tutorials/vim-latex/intro/
 ### Setup Zed to work with LaTeX
 https://jocobo.leaflet.pub/3m5scfnuvek23
 
+Example Settings for LaTeX in Zed:
+
+````json
+"languages": {
+    "LaTeX": {
+      "soft_wrap": "editor_width",
+    },
+  },
+  "lsp": {
+    "texlab": {
+      "settings": {
+        "texlab": {
+          "build": {
+            "onSave": true,
+            "executable": "pdflatex",
+            "args": ["%f"],
+          },
+        },
+      },
+    },
+    "ltex": {
+      "settings": {
+        "ltex": {
+          "language": "de-DE",
+        },
+      },
+    },
+  },
+````
+
 ### Other LaTeX Editors
 https://tex.stackexchange.com/questions/339/latex-editors-ides
 
