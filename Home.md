@@ -2,7 +2,7 @@ Welcome to the IT-Benchmarking wiki!
 
 **Abgabe: 27.02.**
 
-**Zwischenabgabe: 30.01.**
+**Zwischenabgabe: 31.01.**
 
 # Ressources
 ## Setup N8N & Ollama
