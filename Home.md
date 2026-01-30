@@ -41,6 +41,9 @@ https://www.overleaf.com/learn/latex/Bibliography_management_in_LaTeX
 
 https://www.youtube.com/watch?v=bxXMZV9f9P8
 
+## Setup LaTeX on Arch Linux
+sudo pacman -S texlive-basic texlive-latex texlive-latexextra texlive-langgerman texlive-meta
+
 ## AI Research Tools
 https://www.researchrabbit.ai/
 
