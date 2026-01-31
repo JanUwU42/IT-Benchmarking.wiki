@@ -34,7 +34,7 @@ https://jocobo.leaflet.pub/3m5scfnuvek23
 Example Settings for LaTeX in Zed:
 
 ````json
-"languages": {
+  "languages": {
     "LaTeX": {
       "soft_wrap": "editor_width",
     },
@@ -45,8 +45,8 @@ Example Settings for LaTeX in Zed:
         "texlab": {
           "build": {
             "onSave": true,
-            "executable": "pdflatex",
-            "args": ["%f"],
+            "executable": "latexmk",
+            "args": ["-pdf", "%f"],
           },
         },
       },
@@ -72,7 +72,7 @@ https://www.overleaf.com/learn/latex/Bibliography_management_in_LaTeX
 https://www.youtube.com/watch?v=bxXMZV9f9P8
 
 ## Setup LaTeX on Arch Linux
-sudo pacman -S texlive-basic texlive-latex texlive-latexextra texlive-langgerman texlive-meta
+sudo pacman -S texlive-basic texlive-latex texlive-latexextra texlive-langgerman texlive-meta biber
 
 ## AI Research Tools
 https://www.researchrabbit.ai/
