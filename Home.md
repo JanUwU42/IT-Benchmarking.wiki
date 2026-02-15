@@ -6,6 +6,9 @@ Welcome to the IT-Benchmarking wiki!
 
 # Ressources
 ## Setup N8N & Ollama
+### Both in Docker
+https://dev.to/apuchakraborty/the-ultimate-guide-to-running-n8n-with-ollama-llm-locally-using-docker-m5f
+### Manual (n8n - Ollama connection not working)
 `brew install ollama`
 
 `ollama serve`
