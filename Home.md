@@ -5,19 +5,13 @@ Welcome to the IT-Benchmarking wiki!
 **Zwischenabgabe: 31.01.**
 
 # Ressources
-## Setup N8N & Ollama
-### Both in Docker
+## Setup N8N & Ollama with a docker-compose
 https://dev.to/apuchakraborty/the-ultimate-guide-to-running-n8n-with-ollama-llm-locally-using-docker-m5f
-### Manual (n8n - Ollama connection not working)
-`brew install ollama`
 
-`ollama serve`
+`docker-compose up -d`
 
-`ollama run gemma3:1b`
+Get access to Ollama shell: `sudo docker exec -it ollama bash`
 
-`docker volume create n8n_data`
-
-`docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n`
 ## LaTeX Editor
 ### Setup VS Code/Codium to work with LaTeX
 https://mathjiajia.github.io/vscode-and-latex/
