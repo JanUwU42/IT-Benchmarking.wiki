@@ -10,7 +10,7 @@
 
 2. Technologische Grundlagen 4-5 Seiten
    * AI-Benchmarking
-   * KI Agenten und LLM
+   * LLM
    * n8n
    * OLLAMA
      * Begrenzung eigene Hardware
