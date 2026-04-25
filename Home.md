@@ -12,6 +12,13 @@ https://dev.to/apuchakraborty/the-ultimate-guide-to-running-n8n-with-ollama-llm-
 
 Get access to Ollama shell: `sudo docker exec -it ollama bash`
 
+## Python Stuff
+sudo pacman -S python-pip
+python -m venv venv
+source venv/bin/activate.fish
+pip install -r requirements.txt
+python webhook_trigger.py
+
 ## LaTeX Editor
 ### Setup VS Code/Codium to work with LaTeX
 https://mathjiajia.github.io/vscode-and-latex/
